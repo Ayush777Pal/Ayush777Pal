@@ -8,9 +8,9 @@ I’m a passionate developer who enjoys building scalable web applications, solv
 
 ## 🧠 About Me
 
-- 🎓 3rd Year Student at **University of Lucknow**
+- 🎓 4th Year Student at **University of Lucknow**
 - 💻 Strong in **Full-Stack Web Development**
-- 🧩 100+ DSA problems solved across platforms
+- 🧩 400+ DSA problems solved across platforms
 - 🏆 Team Leader & Winner – Internal Hackathon (Smart India Hackathon)
 - 📈 Certified in **Digital Marketing (HubSpot)**
 
